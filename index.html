@@ -1191,7 +1191,7 @@ const UA = navigator.userAgent, IOS = /iPhone|iPad|iPod/.test(UA) || /Macintosh/
   }
 })(), INAPP = framed || PREVIEW || !policy || IOS && !/Safari\//.test(UA) && !navigator.standalone || /; wv\)|FBAN|FBAV|Instagram|Line\//.test(UA);
 let perm = "?", lastErr = "", saidNo = false, askedAt = 0, quick = false;
-const VER = 2;
+const VER = 3;
 const heard = (e) => {
   const t = (Date.now() - askedAt) / 1e3;
   quick = e.code === 1 && t < 0.7;
@@ -1471,7 +1471,7 @@ function choices(l, head, pick) {
     };
     o.append(b);
   });
-  if (head && l.length && document.activeElement !== $("to")) show(o);
+  if (head && l.length && document.activeElement !== $("to")) show($("err").textContent && !pick ? $("err") : o);
 }
 let ty = null, tn = 0;
 $("f").onsubmit = async (e) => {
