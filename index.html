@@ -4,7 +4,7 @@
 :root{--ink:#ffdcd6;--mid:#e09a91;--red:#ff2a20;--deep:#7a1713;color-scheme:dark}*{box-sizing:border-box;margin:0;-webkit-tap-highlight-color:transparent}[hidden]{display:none!important}html,body{height:100%;overflow:hidden;background:#0a0203;color:var(--ink);font:400 17px/1.4 Saira,system-ui,sans-serif}
 #c,#w{position:fixed;top:0;right:0;bottom:0;left:0;width:100%;height:100%}#w{pointer-events:none;z-index:2}button,input{font:inherit;color:inherit}button{background:#1a0607;border:1px solid var(--deep);border-radius:6px;min-height:46px;padding:9px 16px;cursor:pointer}button.hot{background:var(--red);border-color:var(--red);color:#170203;font-weight:650}button:disabled{opacity:.55}:focus-visible{outline:2px solid #8fdcff;outline-offset:2px}
 #f{position:fixed;left:0;right:0;bottom:0;padding:22px max(18px,env(safe-area-inset-right)) max(16px,env(safe-area-inset-bottom)) max(18px,env(safe-area-inset-left));max-height:58%;overflow-y:auto;background:linear-gradient(transparent,#0a0203e6 26px);display:flex;flex-direction:column;max-width:560px;margin:auto}
-h1{font-size:30px;font-weight:600;font-stretch:84%;line-height:1.1}input{width:100%;background:#1a0607;border:1px solid var(--deep);border-radius:6px;padding:12px 13px;min-height:50px}input::placeholder{color:var(--mid)}.r{display:flex}.r>*+*{margin-left:8px}#f>*+*{margin-top:11px}.r button{flex:1}#f>*{flex-shrink:0}#go,#start{min-height:54px;font-size:19px}#found{display:flex;flex-direction:column}#found p,.s{color:var(--mid);font-size:14.5px}#out{display:block;text-align:center;border:1px solid var(--red);border-radius:6px;padding:12px;color:var(--ink);text-decoration:none}#loc,#noloc{background:none;border:0;min-height:44px;text-align:left;padding:4px 0;color:var(--mid);text-decoration:underline;text-underline-offset:3px}#loc:disabled{opacity:1;text-decoration:none;min-height:0}#loc.ok::before{content:'';display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--red);margin-right:8px}#noloc{text-align:center}#fl{display:flex;flex-direction:column}#fl p{color:var(--mid);font-size:14.5px;margin-top:8px}#st{position:fixed;left:16px;right:16px;bottom:calc(74px + env(safe-area-inset-bottom));display:flex;justify-content:center;z-index:3}#st button{min-width:120px;margin:0 5px}.c small{display:block;color:var(--mid);font-size:14px}.near b{color:var(--red);font-weight:650}.c{background:none;border:0;border-bottom:1px solid #3d0b0c;border-radius:0;text-align:left;padding:10px 0}#chosen{color:var(--mid);font-size:14px}#err{color:#8fdcff;min-height:0}.s a{color:inherit}
+h1{font-size:30px;font-weight:600;font-stretch:84%;line-height:1.1}input{width:100%;background:#1a0607;border:1px solid var(--deep);border-radius:6px;padding:12px 13px;min-height:50px}input::placeholder{color:var(--mid)}.r{display:flex}.r>*+*{margin-left:8px}#f>*+*{margin-top:11px}.r button{flex:1}#f>*{flex-shrink:0}#go,#start{min-height:54px;font-size:19px}#found{display:flex;flex-direction:column}#found p,.s{color:var(--mid);font-size:14.5px}#out{display:block;text-align:center;border:1px solid var(--red);border-radius:6px;padding:12px;color:var(--ink);text-decoration:none}#loc,#noloc{background:none;border:0;min-height:44px;text-align:left;padding:4px 0;color:var(--mid);text-decoration:underline;text-underline-offset:3px}#loc:disabled{opacity:1;text-decoration:none;min-height:0}#loc.ok::before{content:'';display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--red);margin-right:8px}#loc.ask{background:#1a0607;border:1px solid var(--red);border-radius:6px;color:var(--ink);text-decoration:none;text-align:center;font-weight:600}#noloc{text-align:center}#fl{display:flex;flex-direction:column}#fl p{color:var(--mid);font-size:14.5px;margin-top:8px}#st{position:fixed;left:16px;right:16px;bottom:calc(74px + env(safe-area-inset-bottom));display:flex;justify-content:center;z-index:3}#st button{min-width:120px;margin:0 5px}.c small{display:block;color:var(--mid);font-size:14px}.near b{color:var(--red);font-weight:650}.c{background:none;border:0;border-bottom:1px solid #3d0b0c;border-radius:0;text-align:left;padding:10px 0}#chosen{color:var(--mid);font-size:14px}#err{color:#8fdcff;min-height:0}.s a{color:inherit}
 #nav{display:none}body.go #nav{display:block}body.go #f{display:none}#say{position:fixed;left:20px;right:20px;text-align:center;color:transparent;font-size:24px;pointer-events:none}#say.plain{color:var(--ink);z-index:3}#info{position:fixed;left:0;right:0;text-align:center;color:var(--ink);z-index:3;padding:0 20px;text-shadow:0 0 8px #0a0203,0 0 3px #0a0203}#acc{color:var(--mid);font-size:14.5px}#acc.bad{color:#8fdcff}
 #hint{position:fixed;left:24px;right:24px;top:max(16px,env(safe-area-inset-top));text-align:center;z-index:3;text-shadow:0 0 8px #0a0203}#m{position:fixed;left:0;right:0;bottom:0;width:100%;height:36%;mask:linear-gradient(transparent,#000 22%);-webkit-mask:linear-gradient(transparent,#000 22%)}#b{position:fixed;left:max(16px,env(safe-area-inset-left));right:max(16px,env(safe-area-inset-right));bottom:max(16px,env(safe-area-inset-bottom));display:flex;justify-content:space-between;z-index:3}
 #err,#err2{white-space:pre-line}#err2{display:none}#err:empty,#chosen:empty{display:none}body.go #err2{display:block;color:#8fdcff;position:fixed;left:20px;right:20px;bottom:calc(76px + env(safe-area-inset-bottom));text-align:center;z-index:4;text-shadow:0 0 6px #0a0203}
@@ -1190,11 +1190,27 @@ const UA = navigator.userAgent, IOS = /iPhone|iPad|iPod/.test(UA) || /Macintosh/
     return true;
   }
 })(), INAPP = framed || PREVIEW || !policy || IOS && !/Safari\//.test(UA) && !navigator.standalone || /; wv\)|FBAN|FBAV|Instagram|Line\//.test(UA);
-let perm = "?", lastErr = "";
-const refused = () => (PREVIEW || framed ? "You are looking at a preview inside another app. That app may have your location, but it does not pass it on to pages. Open your own https address (GitHub Pages) in Safari or Chrome." : INAPP ? "You opened this inside another app, and that app does not pass on your location. Open it in Safari or Chrome." : IOS ? "Your iPhone refuses to share location with this website. Allowing it for another app does not count.\n1. Settings, Privacy & Security, Location Services: on.\n2. In the same list, your browser (Safari Websites or Chrome): While Using.\n3. In Safari, tap the button left of the address, then Website Settings, Location: Allow.\nThen come back here." : "Your phone refuses to share location with this website.\n1. Tap the icon left of the address, Permissions, Location: Allow.\n2. In the settings of your phone, Location must be on, and allowed for this browser.\nThen come back here.") + "\n(".concat([lastErr || "no code", perm, location.protocol.replace(":", ""), INAPP ? "in app" : "browser"].join(", "), ")");
+let perm = "?", lastErr = "", saidNo = false, askedAt = 0, quick = false;
+const VER = 2;
+const heard = (e) => {
+  const t = (Date.now() - askedAt) / 1e3;
+  quick = e.code === 1 && t < 0.7;
+  lastErr = "code ".concat(e.code).concat(e.message ? ' "'.concat(String(e.message).slice(0, 80), '"') : "", ", after ").concat(t.toFixed(1), " s");
+  if (e.code === 1) saidNo = true;
+};
+const refused = () => (PREVIEW || framed ? "You are looking at a preview inside another app. That app may have your location, but it does not pass it on to pages. Open your own https address (GitHub Pages) in Safari or Chrome." : INAPP ? "You opened this inside another app, and that app does not pass on your location. Open it in Safari or Chrome." : IOS ? "".concat(quick ? "Your iPhone said no without asking you, so a saved setting blocks this website." : "Your iPhone said no to this website.", " There are three switches, and all three must be on:\n1. Settings, Privacy & Security, Location Services: on, and Safari Websites on While Using.\n2. Settings, Apps, Safari, Location: Ask or Allow. On older iPhones: Settings, Safari, Location.\n3. In Safari, the button left of the address, then Website Settings, Location: Ask or Allow.\nThen tap the location button above.") : "Your phone refuses to share location with this website.\n1. Tap the icon left of the address, Permissions, Location: Allow.\n2. In the settings of your phone, Location must be on, and allowed for this browser.\nThen tap the location button above.") + "\n(".concat([lastErr || "no code", perm, location.protocol.replace(":", ""), navigator.standalone ? "home screen" : INAPP ? "in app" : "browser", (UA.match(/(?:Version|CriOS|Chrome)\/[\d.]+/) || ["?"])[0], "page " + VER].join(", "), ")");
+function fresh() {
+  try {
+    sessionStorage.setItem("vigilgo.again", JSON.stringify({ dest, q: $("to").value, mode }));
+  } catch {
+  }
+  location.reload();
+}
 function lost(t) {
-  note(t + " Or type below where you are now.");
+  note(t + "\nOr type below where you are now.");
   stop();
+  noLoc = "x";
+  where();
   $("out").hidden = !(INAPP && /^https:/.test(location.href));
   $("out").href = location.href;
   $("fr").hidden = false;
@@ -1225,30 +1241,36 @@ function begin() {
   if (!navigator.geolocation || !isSecureContext) return lost(isSecureContext ? "This browser has no location." : "Phones only share their location with pages on https.");
   if (pos && Date.now() - pos.t > 12e4) pos = null;
   if (!pos && me && !meRough && Date.now() - meAt < 12e4) pos = { p: me, acc: meAcc, speed: 0, t: meAt };
-  let asked = false, no = 0;
+  if (saidNo && !pos) return fresh();
+  let asked = false, no = 0, since = 0;
   clearWatch();
   const go = () => {
     if (!begun) return;
     clearWatch();
+    since = since || Date.now();
+    askedAt = Date.now();
     watch = navigator.geolocation.watchPosition((p) => fix(p.coords), (e) => {
-      lastErr = "code " + e.code;
+      heard(e);
       if (e.code !== 1 || G || !begun) return;
-      if (no++) return lost(refused());
+      if (pos) return plan();
+      if (IOS || no++) return lost(refused());
       setTimeout(go, 900);
     }, { enableHighAccuracy: !no, maximumAge: 5e3, timeout: 3e4 });
   };
   first.then(go);
   clearInterval(tick);
   tick = setInterval(() => {
-    const s = Date.now() - begun;
     if (G || !begun) return clearInterval(tick);
+    if (!since) return;
+    const s = Date.now() - since;
     if (pos && (pos.acc <= 60 || s > 4e3)) return plan();
-    if (!pos && s > 5e3 && !asked) {
+    if (!pos && s > 6e3 && !asked) {
       asked = true;
+      note("If your phone asks for your location, tap Allow.");
       navigator.geolocation.getCurrentPosition((p) => fix(p.coords), () => {
-      }, { enableHighAccuracy: false, maximumAge: 6e5, timeout: 12e3 });
+      }, { enableHighAccuracy: false, maximumAge: 6e5, timeout: 2e4 });
     }
-    if (!pos && s > 2e4) lost(INAPP ? refused() : "Your phone does not tell me where you are. Check that location is on.");
+    if (!pos && s > 35e3) lost(INAPP ? refused() : "Your phone does not tell me where you are. Check that location is on, or go near a window. (".concat(lastErr || "no answer", ", page ").concat(VER, ")"));
   }, 400);
 }
 const clearWatch = () => {
@@ -1310,19 +1332,22 @@ if (navigator.permissions) navigator.permissions.query({ name: "geolocation" }).
   if (s.state === "granted") locate();
   s.onchange = () => {
     perm = s.state;
-    if (s.state === "granted") locate(true);
+    if (s.state === "granted" && !saidNo) locate(true);
   };
 }).catch(() => {
 });
 document.addEventListener("visibilitychange", () => {
-  if (!document.hidden && noLoc && !G) locate("quiet");
+  if (document.hidden || !noLoc || G || begun) return;
+  if (saidNo && !$("from").value) fresh();
+  else if (!saidNo) locate("quiet");
 });
 function where() {
   const o = $("loc"), sure = me && !meRough;
-  o.hidden = !!dest;
+  o.hidden = !!dest && !(noLoc || asking);
   o.classList.toggle("ok", !!me);
   o.disabled = asking && !me || sure;
-  o.textContent = sure ? "Nearest places come first" : me ? "Roughly near ".concat(near || "you", ", judging by your internet. Tap for your exact location") : asking ? "Asking your phone where you are…" : noLoc ? "No location. Tap to try again" : "Use my location to show the nearest first";
+  o.textContent = sure ? "Nearest places come first" : me ? "Roughly near ".concat(near || "you", ", judging by your internet. ").concat(noLoc ? "Try again" : "Tap", " for your exact location") : asking ? "Asking your phone where you are…" : noLoc ? "Try my location again" : "Use my location";
+  o.classList.toggle("ask", !sure && !me && !asking);
 }
 const again = () => {
   if (!dest && lastQ && $("to").value.trim() === lastQ) suggest(lastQ, ++tn);
@@ -1352,58 +1377,68 @@ function locate(force) {
     if (force === true) note(refused());
     return;
   }
+  if (saidNo) {
+    if (force === true) fresh();
+    return;
+  }
   asking = true;
+  askedAt = Date.now();
+  note("");
   where();
-  let id = null, over = false, t0 = 0, hi = false;
-  const end = () => {
-    over = true;
-    asking = false;
-    clearTimeout(slow);
-    if (id !== null) navigator.geolocation.clearWatch(id);
-  };
+  let got = false, ended = false, tries = 0;
   const ok = (p) => {
-    if (over) return;
+    if (got) return;
+    got = true;
     end();
-    const fresh = !me || meRough;
+    const first = !me || meRough;
     me = [p.coords.longitude, p.coords.latitude];
     meRough = false;
     meAcc = p.coords.accuracy || 5e3;
     meAt = Date.now();
     noLoc = "";
-    note("");
+    saidNo = false;
+    store.set("ok", 1);
+    if (!G) note("");
     where();
-    if (fresh || force) again();
-  }, no = (e) => {
-    if (over) return;
-    lastErr = "code " + e.code;
-    if (e.code !== 1 && !e.last) {
-      t0 = t0 || Date.now();
-      if (Date.now() - t0 < 14e3 || !hi) {
-        if (!hi) {
-          hi = true;
-          navigator.geolocation.getCurrentPosition(ok, no, { enableHighAccuracy: true, maximumAge: 6e5, timeout: 14500 });
-        }
-        return;
-      }
-    }
+    if (first || force) again();
+  };
+  const end = () => {
+    ended = true;
+    asking = false;
+    clearTimeout(slow);
+    clearTimeout(limit);
+  }, fail = (e) => {
+    if (got || ended) return;
     end();
     noLoc = "x";
     where();
     rough();
-    if (force === true) note(e.code === 1 ? refused() : "Your phone cannot find you right now. Check that location is on, or go near a window. (" + lastErr + ")");
+    if (force === true) note(e.code === 1 ? refused() : "Your phone cannot find you right now. Check that location is on, or go near a window. (".concat(lastErr, ", page ").concat(VER, ")"));
   };
-  const slow = setTimeout(rough, 6e3);
-  setTimeout(() => {
-    if (!over && !hi) {
-      hi = true;
-      navigator.geolocation.getCurrentPosition(ok, no, { enableHighAccuracy: true, maximumAge: 6e5, timeout: 2e4 });
+  const no = (e) => {
+    if (got || ended) return;
+    heard(e);
+    if (e.code === 1) {
+      if (!IOS && !tries++) {
+        saidNo = false;
+        setTimeout(ask, 900);
+      } else fail(e);
+      return;
     }
-  }, 3e3);
-  setTimeout(() => {
-    if (!over) no({ code: 3, last: 1 });
-  }, 45e3);
-  id = navigator.geolocation.watchPosition(ok, no, { enableHighAccuracy: false, maximumAge: 6e5, timeout: 9e3 });
-  if (over && id !== null) navigator.geolocation.clearWatch(id);
+    if (++tries < 4) setTimeout(ask, 700);
+    else fail(e);
+  };
+  const ask = () => {
+    if (got || ended) return;
+    if (tries) askedAt = Date.now();
+    if (tries % 2) navigator.geolocation.getCurrentPosition(ok, no, { enableHighAccuracy: true, maximumAge: 6e5, timeout: 15e3 });
+    else navigator.geolocation.getCurrentPosition(ok, no, { maximumAge: 6e5, timeout: 1e4 });
+  };
+  const slow = setTimeout(rough, 8e3), limit = setTimeout(() => {
+    lastErr = lastErr || "no answer in 60 s";
+    fail({ code: 3 });
+  }, 6e4);
+  ask();
 }
 function choices(l, head, pick) {
   const o = $(pick ? "fl" : "found");
@@ -1468,10 +1503,7 @@ $("f").onsubmit = async (e) => {
 const suggest = async (q, n) => {
   try {
     const l = await Finder.find((_, u, ms) => get(u, ms), q, pos && !pos.manual ? pos.p : me, true);
-    if (n === tn && !dest && l.length) {
-      note("");
-      choices(l, "Did you mean");
-    }
+    if (n === tn && !dest && l.length) choices(l, "Did you mean");
   } catch {
   }
 };
@@ -1491,7 +1523,9 @@ $("to").oninput = () => {
   lastQ = q;
   ty = setTimeout(() => suggest(q, n), 600);
 };
-$("to").addEventListener("focus", () => locate());
+$("to").addEventListener("focus", () => {
+  if (store.get("ok")) locate();
+});
 $("loc").onclick = () => locate(true);
 $("nx").onclick = () => step(1);
 $("bk").onclick = () => step(-1);
@@ -1555,6 +1589,20 @@ document.fonts.ready.then(() => {
 });
 if (!hash()) choices(store.get("recent") || [], "Last time");
 addEventListener("hashchange", hash);
+try {
+  const a = JSON.parse(sessionStorage.getItem("vigilgo.again"));
+  sessionStorage.removeItem("vigilgo.again");
+  if (a) {
+    pickMode(a.mode);
+    if (a.dest) setDest(a.dest);
+    else if (a.q) {
+      $("to").value = lastQ = a.q;
+      suggest(a.q, ++tn);
+    }
+    locate(true);
+  }
+} catch {
+}
 window.VG = { locate, get pos() {
   return pos;
 }, get si() {
